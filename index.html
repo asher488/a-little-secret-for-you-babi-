@@ -1,0 +1,441 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8e9ed">
+  <title>A Little Secret For You ♡</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- PASSWORD SCREEN -->
+  <section class="lock-screen" id="lockScreen">
+    <div class="lock-card">
+      <div class="lock-heart">♡</div>
+      <p class="eyebrow">A PRIVATE LITTLE SURPRISE</p>
+      <h1>A little secret<br><em>just for you.</em></h1>
+
+      <p class="lock-message">
+        Hi babi! I made something special just for you.
+        But first, you need our little secret code. ♡
+      </p>
+
+      <form id="passwordForm">
+        <label for="passwordInput">OUR SECRET PASSWORD</label>
+        <input type="password" id="passwordInput"
+          placeholder="Enter our secret code"
+          autocomplete="off" inputmode="numeric"
+          maxlength="8" required>
+
+        <p id="passwordMessage" class="password-message" aria-live="polite"></p>
+
+        <button type="submit" class="primary-btn">
+          UNLOCK MY SURPRISE ♡
+        </button>
+      </form>
+
+      <p class="lock-footer">Made with love, from your babi.</p>
+    </div>
+  </section>
+
+  <!-- MAIN WEBSITE -->
+  <div id="websiteContent" class="website-locked">
+
+    <div class="hearts-bg" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="logo" href="#home">ever<span>♡</span></a>
+      <span class="header-note">a little surprise, made with love</span>
+      <button class="music-btn" id="musicBtn" type="button">
+        <span>♫</span> <b id="musicLabel">MUSIC OFF</b>
+      </button>
+    </header>
+
+    <main>
+
+      <!-- HOME -->
+      <section class="landing section" id="home">
+        <div class="date-pill">✦ &nbsp; A SPECIAL DAY TO REMEMBER &nbsp; ✦</div>
+
+        <div class="landing-card">
+          <p class="eyebrow">A LITTLE SURPRISE FOR YOU</p>
+          <h1>For my <em id="landingName">babi</em> ♡</h1>
+
+          <div class="bouquet-frame">
+            <img src="assets/memory-01.webp" alt="Pink flowers">
+            <span class="image-tag">a gift from my heart</span>
+          </div>
+
+          <p class="landing-message">
+            I made this little corner of the internet just for you.
+            Every detail carries a little piece of my heart. ♡
+          </p>
+
+          <button class="primary-btn" id="openGift">
+            OPEN YOUR GIFT <span>♡</span>
+          </button>
+
+          <p class="tiny-note">A little moment, made just for us.</p>
+        </div>
+
+        <div class="landing-bottom">MADE WITH LOVE <span>♡</span></div>
+      </section>
+
+      <!-- SPECIAL DATE -->
+      <section class="special-date section">
+        <div class="date-card">
+          <p class="eyebrow">OUR SPECIAL DAY</p>
+          <h2 id="specialDate">December 22, 2026</h2>
+          <h3>Seven months with you ♡</h3>
+          <p>Another chapter, another memory, and another reason to love you.</p>
+        </div>
+      </section>
+
+      <!-- JOURNEY -->
+      <section class="journey section" id="journey">
+        <div class="section-heading">
+          <p class="eyebrow">YOUR LITTLE SURPRISE JOURNEY</p>
+          <h2>Made of love, <em>just for you.</em></h2>
+          <p>Take your time. Every little part has a piece of my heart.</p>
+        </div>
+
+        <div class="steps">
+          <article class="step">
+            <div class="step-image">
+              <img src="assets/memory-06.jpg" alt="Romantic stationery">
+            </div>
+            <div>
+              <span class="step-number">01</span>
+              <h3>Open the envelope</h3>
+              <p>A little letter with a whole lot of love.</p>
+            </div>
+          </article>
+
+          <article class="step">
+            <div class="step-image">
+              <img src="assets/memory-03.jpg" alt="Romantic moments">
+            </div>
+            <div>
+              <span class="step-number">02</span>
+              <h3>Read my letter</h3>
+              <p>Words that I want you to keep in your heart.</p>
+            </div>
+          </article>
+
+          <article class="step">
+            <div class="step-image">
+              <img src="assets/memory-04.jpg" alt="Couple sharing a moment">
+            </div>
+            <div>
+              <span class="step-number">03</span>
+              <h3>Our memories</h3>
+              <p>Little moments that mean everything to me.</p>
+            </div>
+          </article>
+
+          <article class="step">
+            <div class="step-image">
+              <img src="assets/memory-07.jpg" alt="Beautiful flowers">
+            </div>
+            <div>
+              <span class="step-number">04</span>
+              <h3>Final surprise</h3>
+              <p>One last message, straight from my heart.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- LOVE LETTER -->
+      <section class="letter-section section" id="letterSection">
+        <div class="section-heading">
+          <p class="eyebrow">WORDS FROM MY HEART</p>
+          <h2>A letter for <em id="letterName">my babi</em></h2>
+          <p>There's something I've been wanting to tell you.</p>
+        </div>
+
+        <div class="envelope-scene">
+          <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open the letter">
+            <div class="env-back"></div>
+
+            <div class="letter-paper">
+              <div class="paper-top">A LITTLE LETTER, SEALED WITH LOVE</div>
+              <h3>My dearest <span id="insideName">babi</span>,</h3>
+              <p id="letterText"></p>
+              <p class="signature">
+                Forever yours,<br>
+                <span id="senderName">your babi</span> ♡
+              </p>
+            </div>
+
+            <div class="env-left"></div>
+            <div class="env-right"></div>
+            <div class="env-bottom"></div>
+            <div class="env-flap"></div>
+            <div class="wax">♡</div>
+          </div>
+
+          <button class="text-btn" id="openLetter">
+            TAP TO OPEN YOUR LETTER <span>↗</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- MEMORIES -->
+      <section class="memories-section section" id="memories">
+        <div class="section-heading">
+          <p class="eyebrow">OUR LITTLE WORLD</p>
+          <h2>Our <em>memories.</em></h2>
+          <p>My favorite moments will always have you in them.</p>
+        </div>
+
+        <div class="memory-grid">
+          <figure class="memory memory-large">
+            <img src="assets/memory-01.webp" alt="A photo together outdoors" loading="lazy">
+            <figcaption><b>01</b><span>My favorite place is beside you.</span></figcaption>
+          </figure>
+          <figure class="memory">
+            <img src="assets/memory-02.jpg" alt="A playful selfie together" loading="lazy">
+            <figcaption><b>02</b><span>Little moments at home.</span></figcaption>
+          </figure>
+          <figure class="memory">
+            <img src="assets/memory-03.jpg" alt="A helmet selfie together" loading="lazy">
+            <figcaption><b>03</b><span>Every ride is better with you.</span></figcaption>
+          </figure>
+          <figure class="memory memory-wide">
+            <img src="assets/memory-04.jpg" alt="Sharing a laugh at a cafe" loading="lazy">
+            <figcaption><b>04</b><span>Your laugh is one of my favorite sounds.</span></figcaption>
+          </figure>
+          <figure class="memory">
+            <img src="assets/memory-05.jpg" alt="A close selfie together" loading="lazy">
+            <figcaption><b>05</b><span>Just us, and that's enough.</span></figcaption>
+          </figure>
+          <figure class="memory">
+            <img src="assets/memory-06.jpg" alt="A collection of fun selfies" loading="lazy">
+            <figcaption><b>06</b><span>Different faces, same favorite person.</span></figcaption>
+          </figure>
+          <figure class="memory memory-wide">
+            <img src="assets/memory-07.jpg" alt="A birthday cake moment together" loading="lazy">
+            <figcaption><b>07</b><span>Celebrating the sweetest memories.</span></figcaption>
+          </figure>
+          <figure class="memory memory-last">
+            <img src="assets/memory-08.jpg" alt="A cozy close-up selfie" loading="lazy">
+            <figcaption><b>08</b><span>One more memory I want to keep.</span></figcaption>
+          </figure>
+        </div>
+
+        <p class="photo-tip">Eight little pieces of our story, kept here forever. Tap any photo to see it bigger. ♡</p>
+      </section>
+
+      <!-- OPEN WHEN LETTERS -->
+      <section class="open-when-section section" id="openWhen">
+        <div class="section-heading">
+          <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+          <h2>Open when <em>you need me.</em></h2>
+          <p>For the days when I can't be beside you, let these little letters remind you that I am always here. ♡</p>
+        </div>
+
+        <div class="open-when-grid">
+          <details class="love-letter-card">
+            <summary><span class="letter-icon">♡</span><span>Open when you're sad</span><span class="letter-arrow">+</span></summary>
+            <div class="letter-message">
+              <p>Hi babi ko. I wish I could be beside you right now, hug you tightly, and remind you that everything will be okay.</p>
+              <p>You don't have to be strong all the time. It's okay to feel tired, to cry, and to have bad days. I'll always be here to listen, understand, and love you through it all.</p>
+              <p>Remember, babi, you are never alone. I love you so much. ♡</p>
+            </div>
+          </details>
+
+          <details class="love-letter-card">
+            <summary><span class="letter-icon">♡</span><span>Open when you miss me</span><span class="letter-arrow">+</span></summary>
+            <div class="letter-message">
+              <p>I miss you too, babi. More than words can explain.</p>
+              <p>I wish I could teleport right beside you, hold your hand, and give you the warmest hug.</p>
+              <p>Until I see you again, imagine me hugging you right now. I love you! ♡</p>
+            </div>
+          </details>
+
+          <details class="love-letter-card">
+            <summary><span class="letter-icon">♡</span><span>Open when you need a hug</span><span class="letter-arrow">+</span></summary>
+            <div class="letter-message">
+              <p>Come here, babi. Sending you the biggest, warmest, tightest virtual hug!</p>
+              <p>Imagine my arms around you, telling you how precious you are to me. I hope this little letter makes you feel safe and loved.</p>
+              <p>One day, I'll give you all these hugs in person. For now, here's one extra kiss. Mwah! ♡</p>
+            </div>
+          </details>
+
+          <details class="love-letter-card">
+            <summary><span class="letter-icon">♡</span><span>Open when you can't sleep</span><span class="letter-arrow">+</span></summary>
+            <div class="letter-message">
+              <p>Hey babi, it's okay. Take a deep breath and let go of everything that's bothering you tonight.</p>
+              <p>I hope your mind finds peace and your heart feels lighter. If I were there, I'd hold you close until you fall asleep.</p>
+              <p>Goodnight, my love. Dream sweetly. I'll always be cheering for you. ♡</p>
+            </div>
+          </details>
+
+          <details class="love-letter-card">
+            <summary><span class="letter-icon">♡</span><span>Open when you doubt yourself</span><span class="letter-arrow">+</span></summary>
+            <div class="letter-message">
+              <p>Babi, I hope you see yourself the way I see you. You're amazing, even on the days you don't feel like it.</p>
+              <p>I'm proud of you, your efforts, your little wins, and even the battles you never tell anyone about. Please don't be too hard on yourself.</p>
+              <p>I believe in you. Always. ♡</p>
+            </div>
+          </details>
+
+          <details class="love-letter-card">
+            <summary><span class="letter-icon">♡</span><span>Open when you're happy</span><span class="letter-arrow">+</span></summary>
+            <div class="letter-message">
+              <p>Seeing you happy makes my heart happy too!</p>
+              <p>I hope you enjoy every beautiful moment life gives you. Keep smiling that pretty smile of yours, babi.</p>
+              <p>I wish I could be there celebrating with you. You deserve all the happiness in the world. ♡</p>
+            </div>
+          </details>
+        </div>
+
+        <p class="open-when-footer">No matter what day it is, you will always have my love. ♡</p>
+      </section>
+
+      <!-- 20 REASONS WHY I LOVE YOU -->
+      <section class="reasons-section section" id="reasons">
+        <div class="section-heading">
+          <p class="eyebrow">A LITTLE REMINDER</p>
+          <h2>20 reasons why <em>I love you.</em></h2>
+          <p>Tap each heart, babi. Every single one has a reason. ♡</p>
+        </div>
+
+        <div class="reasons-grid">
+          <details class="reason-card"><summary>♡ <span>01</span></summary><p>Your beautiful smile.</p></details>
+          <details class="reason-card"><summary>♡ <span>02</span></summary><p>The way you make me laugh.</p></details>
+          <details class="reason-card"><summary>♡ <span>03</span></summary><p>Your caring heart.</p></details>
+          <details class="reason-card"><summary>♡ <span>04</span></summary><p>How you make ordinary days special.</p></details>
+          <details class="reason-card"><summary>♡ <span>05</span></summary><p>Your cute little habits.</p></details>
+          <details class="reason-card"><summary>♡ <span>06</span></summary><p>The comfort I feel when I'm with you.</p></details>
+          <details class="reason-card"><summary>♡ <span>07</span></summary><p>Your beautiful eyes.</p></details>
+          <details class="reason-card"><summary>♡ <span>08</span></summary><p>How you understand me.</p></details>
+          <details class="reason-card"><summary>♡ <span>09</span></summary><p>Your patience with me.</p></details>
+          <details class="reason-card"><summary>♡ <span>10</span></summary><p>The way you make me feel loved.</p></details>
+          <details class="reason-card"><summary>♡ <span>11</span></summary><p>Your random stories.</p></details>
+          <details class="reason-card"><summary>♡ <span>12</span></summary><p>Every little moment we share.</p></details>
+          <details class="reason-card"><summary>♡ <span>13</span></summary><p>Your strength, even on hard days.</p></details>
+          <details class="reason-card"><summary>♡ <span>14</span></summary><p>How you make me feel at home.</p></details>
+          <details class="reason-card"><summary>♡ <span>15</span></summary><p>Your laugh that I never get tired of.</p></details>
+          <details class="reason-card"><summary>♡ <span>16</span></summary><p>The little things you do for me.</p></details>
+          <details class="reason-card"><summary>♡ <span>17</span></summary><p>Because I can be myself with you.</p></details>
+          <details class="reason-card"><summary>♡ <span>18</span></summary><p>Because every adventure is better with you.</p></details>
+          <details class="reason-card"><summary>♡ <span>19</span></summary><p>Because I choose you, every day.</p></details>
+          <details class="reason-card"><summary>♡ <span>20</span></summary><p>Simply because you're you. And that's everything. ♡</p></details>
+        </div>
+
+        <p class="reasons-footer">And babi, these are only 20. I could give you a million more reasons. ♡</p>
+      </section>
+
+      <!-- LOVE COUPONS -->
+      <section class="coupons-section section" id="coupons">
+        <div class="section-heading">
+          <p class="eyebrow">A LITTLE GIFT FROM ME</p>
+          <h2>Love <em>coupons.</em></h2>
+          <p>Some little promises you can redeem anytime. No expiration date. ♡</p>
+        </div>
+
+        <div class="coupons-grid">
+          <article class="love-coupon">
+            <span class="coupon-icon">♡</span>
+            <p class="coupon-label">COUPON NO. 01</p>
+            <h3>One big warm hug</h3>
+            <p>Redeem for one super tight hug whenever you need it.</p>
+            <span class="coupon-stamp">FOR MY BABi</span>
+          </article>
+
+          <article class="love-coupon">
+            <span class="coupon-icon">☕</span>
+            <p class="coupon-label">COUPON NO. 02</p>
+            <h3>Your favorite treat</h3>
+            <p>One treat of your choice, because you deserve something sweet.</p>
+            <span class="coupon-stamp">FOR MY BABi</span>
+          </article>
+
+          <article class="love-coupon">
+            <span class="coupon-icon">♡</span>
+            <p class="coupon-label">COUPON NO. 03</p>
+            <h3>Movie date with me</h3>
+            <p>You choose the movie. I'll bring the cuddles.</p>
+            <span class="coupon-stamp">FOR MY BABi</span>
+          </article>
+
+          <article class="love-coupon">
+            <span class="coupon-icon">✿</span>
+            <p class="coupon-label">COUPON NO. 04</p>
+            <h3>One special date</h3>
+            <p>A date planned just for you. Your happiness is the plan.</p>
+            <span class="coupon-stamp">FOR MY BABi</span>
+          </article>
+
+          <article class="love-coupon">
+            <span class="coupon-icon">♡</span>
+            <p class="coupon-label">COUPON NO. 05</p>
+            <h3>Unlimited kisses</h3>
+            <p>Redeem whenever you want. Terms and conditions: no limit!</p>
+            <span class="coupon-stamp">FOR MY BABi</span>
+          </article>
+
+          <article class="love-coupon">
+            <span class="coupon-icon">∞</span>
+            <p class="coupon-label">COUPON NO. 06</p>
+            <h3>One whole day together</h3>
+            <p>A day for us. No rush, just quality time and happy memories.</p>
+            <span class="coupon-stamp">FOR MY BABi</span>
+          </article>
+        </div>
+
+        <p class="coupons-footer">All coupons are valid forever, because my love for you has no expiration date. ♡</p>
+      </section>
+
+      <!-- FINAL SURPRISE -->
+      <section class="final-section section" id="final">
+        <div class="rose-heart">♡</div>
+        <p class="eyebrow">AND BEFORE YOU GO...</p>
+
+        <h2>Here's to more months,<br><em>more memories, and more us.</em></h2>
+
+        <p class="final-message">
+          Thank you for being my favorite person.<br>
+          I hope you always feel how much you mean to me.<br>
+          I love you more than words can say. ♡
+        </p>
+
+        <div class="final-date">7 MONTHS &nbsp; · &nbsp; DECEMBER 22, 2026 &nbsp; · &nbsp; ALWAYS US</div>
+
+        <button class="primary-btn replay" id="replay">
+          EXPERIENCE IT AGAIN ♡
+        </button>
+      </section>
+
+    </main>
+
+    <footer>
+      <span class="logo">ever<span>♡</span></span>
+      <span>MADE WITH LOVE, JUST FOR YOU</span>
+      <span>∞</span>
+    </footer>
+
+    <div class="photo-lightbox" id="photoLightbox" aria-hidden="true" role="dialog" aria-label="Photo viewer">
+      <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close photo">×</button>
+      <img id="lightboxImage" src="" alt="Expanded memory">
+      <p id="lightboxCaption"></p>
+    </div>
+
+    <audio id="bgMusic" loop>
+      <source src="assets/music.mp3" type="audio/mpeg">
+    </audio>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
